@@ -1,0 +1,17 @@
+{
+  "version": "1.3.13",
+  "build": 18,
+  "notes": "More channels get a guide by themselves, and +1 channels no longer show listings an hour out. Check guide matches only appears when there is something to decide.",
+  "apks": {
+    "armeabi-v7a": {
+      "url": "https://raw.githubusercontent.com/logicaldiarmuid/iptv-player-releases/main/app-armeabi-v7a-release.apk",
+      "sha256": "a0f19402264001f1e065dadd16c976ca564b3585731eebf40c2b433e37baa0b3",
+      "size": 32520574
+    },
+    "arm64-v8a": {
+      "url": "https://raw.githubusercontent.com/logicaldiarmuid/iptv-player-releases/main/app-arm64-v8a-release.apk",
+      "sha256": "c8e1b20292ec509fd6dbfa2a652a042bdab37b9227a4230799148e0e00e26382",
+      "size": 35287902
+    }
+  }
+}
